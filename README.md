@@ -3,10 +3,11 @@
 FTC Dashboard provides telemetry and monitoring tools for FTC robots during operation with the following features:
 
 - Live telemetry with plots and field graphics
+- Hardware configuration from the web
 - Live configuration variables
-- Camera streaming
+- Live hardware telemetry and tuning
+- Limelight camera and webcam streaming
 - Limited op mode controls and gamepad support
-  - Note: Gamepad support is volatile due to unstable browser APIs
 - Custom dashboard layouts
 - Telemetry CSV export
 

@@ -158,7 +158,7 @@ object RobotConstants {
 
 ## Op Mode Controls
 
-Op mode controls replicate limited DS functionality. Some gamepads are supported for testing in a pinch. Plug them in and press Start-A/B as usual to activate. Dashboard gamepads will have higher latency and less robustness than DS ones and should be used accordingly. Safety mechanisms attempt to stop the robot if gamepads spontaneously disconnect, but there are no guarantees.
+Op mode controls replicate limited DS functionality. Most gamepads are supported for testing in a pinch. Plug them in and press Start-A/B as usual to activate. Dashboard gamepads will have higher latency and less robustness than DS ones and should be used accordingly. Safety mechanisms attempt to stop the robot if gamepads spontaneously disconnect, but there are no guarantees.
 
 ## Camera
 
@@ -171,3 +171,12 @@ int cameraMonitorViewId = hardwareMap.appContext.getResources().getIdentifier("c
 OpenCvWebcam camera = OpenCvCameraFactory.getInstance().createWebcam(hardwareMap.get(WebcamName.class, "Webcam 1"), cameraMonitorViewId);
 FtcDashboard.getInstance().startCameraStream(camera, 0);
 ```
+
+Alternatively, a Limelight 3A camera can be streamed to the dashboard.
+
+```java
+Limelight3A limelight = hardwareMap.get(Limelight3A.class, "limelight");
+FtcDashboard.getInstance().startCameraStream(limelight, 0);
+```
+
+## Hardware Configuration
